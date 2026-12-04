@@ -30,7 +30,7 @@ spec:
               type: RuntimeDefault
           initContainers:
             - name: lego
-              image: goacme/lego:v5.5.2@sha256:1944e8c36055beec47c7de6f15202b41128be75eea0ffa257f0c14d93c5155fd
+              image: goacme/lego:v5.9.0@sha256:25e4405a2a400f7d6a2b2802659b72972555805eb9b91a634def160cf69a47ef
               # `run` gets a certificate, or renews it when due (lego v5).
               args:
                 - run
