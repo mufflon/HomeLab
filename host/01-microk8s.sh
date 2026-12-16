@@ -3,8 +3,8 @@
 # Idempotent, safe to re-run. On the server: sudo bash 01-microk8s.sh 2>&1 | tee 01-microk8s.log
 set -euo pipefail
 
-CHANNEL=1.36/stable
-TRAEFIK_CHART=42.0.0                     # replaces the addon's own (39.0.8 in MicroK8s 1.36); Renovate proposes bumps
+CHANNEL=1.37/stable
+TRAEFIK_CHART=42.4.3                     # replaces the addon's own (39.0.8 in MicroK8s 1.36); Renovate proposes bumps
 TRAEFIK_REPO=https://traefik.github.io/charts
 DEFAULT_CERT=ingress/wildcard-home-tls   # written by the lego CronJob (k8s/ingress)
 OWNER=${SUDO_USER:-mufflon}
